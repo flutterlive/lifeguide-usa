@@ -23,4 +23,3 @@ Description: Practical guides, helpful tools, and simple solutions for everyday 
 Preview image: a real screenshot of this website's homepage, configured via Open Graph and Twitter/X meta tags.
 
 ## Ads
-No ads are shown in this version. Real Google AdSense ads will be added later, after approval and a publisher ID.
